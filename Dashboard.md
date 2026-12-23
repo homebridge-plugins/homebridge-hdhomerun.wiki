@@ -9,7 +9,7 @@ The plugin has a live dashboard, as a tab in the Homebridge UI (the plugin's **S
 - **Reception** - signal per channel over 7 or 30 days, weakest first, or per frequency, which is the view to use when lining up an aerial.
 - **Statistics** - tuner time, sessions, time with every tuner busy, top channels, watching devices, and an hour-of-day profile.
 - **Sessions** - each channel watched: when, by which device, how long, and the signal quality.
-- **Channels** - the tuner's channel list, which channels are on now, and how long each was watched in the last 30 days.
+- **Channels** - the tuner's channel list, which channels are on now, and how long your 15 most-watched channels were watched in the last 30 days.
 - **Settings** (Homebridge UI only) - search the network for HDHomeRun tuners or test an address, add them with one click, and the normal settings form below.
 
 ![Recordings tab](images/recordings-light.png)
