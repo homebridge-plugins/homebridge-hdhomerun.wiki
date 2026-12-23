@@ -54,7 +54,7 @@ Add the following to your configuration file inside the `platforms` array.
 | `enabled` | `boolean` | `true` | Use Channels DVR (recordings and online channels) |
 | `url` | `string` | - | Leave empty if Channels DVR runs on this Homebridge machine; it is found by itself. |
 | `homekit` | `boolean` | `true` | Switches for the channels Channels DVR streams from your M3U (and other online) sources, which the HDHomeRun never sees. |
-| `switchName` | `string` | `Online TV` | The switch is called " In Use". |
+| `switchName` | `string` | `Online TV` | The switch is called "(this name) In Use", for example "Online TV In Use". |
 | `onlineSwitch` | `boolean` | `true` | "In Use" switch (on while any online channel is watched) |
 | `channelSwitches` | `array` | - | Channel numbers as Channels DVR shows them. Each gets its own switch, on while that channel is watched through Channels DVR, from any source. |
 | `includeRecordings` | `boolean` | `false` | Recordings turn the switches on too |
