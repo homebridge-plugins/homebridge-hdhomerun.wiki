@@ -10,9 +10,9 @@
 
 ## Finding Tuners
 
-- With no devices in the settings, the plugin finds HDHomeRun tuners on your network by itself (a UDP broadcast every 10 minutes).
+- The plugin finds HDHomeRun tuners on your network by itself (a UDP broadcast every 10 minutes), unless you turn this off in the settings.
 - A tuner on another subnet or VLAN won't answer the broadcast. Add it under **Devices** with its address.
-- If a tuner gets a new address, the plugin follows it.
+- If a tuner gets a new address, the plugin follows it, unless an address is set for it under **Devices** (the **Add** button sets one). To let the plugin follow it, leave the address empty and keep only the Device ID.
 
 ## Channels DVR
 
