@@ -8,15 +8,16 @@ The **Apple Home connection** setting (`appleHome`) chooses how the plugin's acc
 | Matter only (`matterOnly`) | Everything over Matter, nothing over HomeKit |
 | HomeKit only (`homekit`) | Everything over HomeKit, with no watts |
 
+- With **Separate switches**, the default choice shows no watts. Choose **Matter only** to get them.
 - Matter needs Homebridge `v2.3` or above, with **Enable Matter** turned on for the bridge this plugin runs on.
 - Watts on the Home app tile need iOS/tvOS `27` or above. Earlier versions show the outlet without watts.
 - Without Matter, the plugin uses HomeKit, and the log says why.
 
 ## Setting Up TV In Use With Watts
 
-1. Run the plugin as a child bridge: **Plugins** → HDHomeRun → ⋮ → **Bridge Settings**.
+1. Run the plugin as a child bridge: **Plugins** → HDHomeRun → ⋮ → **Child Bridge Config**.
 2. Turn on **Enable Matter** for that child bridge. Keep HAP on, as the Poor Reception sensor still uses it.
-3. Restart Homebridge. The log shows `[Matter] "TV In Use" published`, and the bridge's Matter pairing code.
+3. Restart Homebridge. The log shows `[Matter] "TV In Use" published with estimated watts and kWh`, and the bridge's Matter pairing code.
 4. In the Home app, tap **+** → **Add Accessory**, and scan or enter that Matter code.
 
 - The Matter outlet replaces the HomeKit TV In Use switch, so automations on the old switch need moving to the new one.
