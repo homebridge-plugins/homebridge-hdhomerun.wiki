@@ -10,10 +10,10 @@ The plugin finds tuners with a broadcast on your local network.
 
 ### "Unreachable" in the Log
 
-The plugin could not reach a tuner, so its switches show a fault and its Online sensor opens.
+The plugin could not reach a tuner. Its switches turn off after the turn-off delay, and its Online sensor (if you turned it on) opens.
 
 * Check the tuner is powered on and connected.
-* If its address changed and discovery is off, update its address under **Devices**.
+* If its address changed, update it under **Devices**. If no address is set there and discovery is on, the plugin finds the new one by itself.
 
 ### "Dashboard Could Not Listen on Port 8588"
 
@@ -25,6 +25,7 @@ Something else on the machine already uses port 8588.
 
 * Watts need Homebridge `v2.3` or above, **Enable Matter** on for the plugin's bridge, and iOS/tvOS `27` or above - see [[Apple Home and Matter]].
 * The log says why the plugin is using HomeKit instead of Matter.
+* With **Separate switches**, watts need the **Matter only** connection.
 
 ### "Could Not Save State.json"
 
